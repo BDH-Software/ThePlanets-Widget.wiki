@@ -1,4 +1,4 @@
-A planetarium on your Garmin smart watch - shows positions of sun & planets in the sky, and a moving top-down views of the solar system from close, medium, and wide views.  Includes all naked-eye planets OR all major planets plus Pluto & Ceres.
+THE PLANETS is planetarium Glance & Widget for your Garmin smart watch. It shows positions of sun & planets in the sky currently & moving forward/backward by minutes, hours, days, years, or many years.  Includes all naked-eye planets OR all major planets plus Pluto & Ceres.
 
 It's a planetarium & naked-eye/binocular astronomy viewing guide on your wrist: What is up tonight or right now? at a glance.
 
@@ -7,9 +7,9 @@ Additional markings on the Widget Solar Clock view show sunrise, sunset, moon ph
 This is the glance/widget version of The Planets.
 
 **BUTTONS**
- * _BACK_ moves to 2nd screen (time increment 24 hrs) and then _EXITS_
  * _START_ starts & stops time
  * _UP/DOWN_ move time forward/backward OR, if time is _STARTED_, makes time move faster/slower
+ * _BACK_ moves to 2nd screen (time increment 24 hrs) and then _EXITS_
  * _MENU_ allows you to change several options & see help/planet abbreviations, including: Show more or fewer planets, make planet size larger or smaller, show planet labels or not, view help tips & planet abbreviations.
  * _TO EXIT_: Press BACK 2X.
 
@@ -28,6 +28,18 @@ This is the glance/widget version of The Planets.
    <img src="marketing/photos/ecliptic-sample-FR956-fullwatch.jpg" width = 300px>
 
 Watch tonight's sky, or the outer Solar System over the next 4000 years, unfold in beautiful animations and graphics.
+
+ * Watch the sunset, sunrise, dawn, dusk, astronomical dawn/dusk, and night markings around the circle.  The sun will pass each of those points each day. 
+    * Dawn & dusk are "civil dawn" and "civil dusk", which indicate earliest & latest usable daylight.
+    * Astronomical dawn & dusk indicate (approximately) the times when lingering daylight will no longer affect telescope or astronomical viewing.
+ * Watch the horizon marks, which will tip from side to side throughout the day.  Any planet above this mark is above the horizon; below the mark is below the horizon. You will note the horizon mark swings to match exactly with sunrise & sunset at those times of day. At other times of day it is marking the time of 'planet rise' or 'planet set' for a planet at that point on the ecliptic at that time.
+
+**SECOND SCREEN: MOVE BY DAYS**
+When you press _BACK_ you will move to the second screen.  It looks the same as the first, but now the _time increment_ is set to 24 hours.  So when you press UP/DOWN or START the sun remains stationary, while all the other planets move. You will see how all the planets & the moon will move in relation to the sun - which planets will be up in the morning or evening, which will be closer & further from the sun, and so on.
+
+ * Watch the four white spikes, which represent the Winter & Summer Solstice, and the Spring & Fall Equinox.   You will see the sun gradually move towards, and then away from, each Solstice & Equinox point.
+
+ * Watch the sunrise, sunset, dawn/dusk, astronomical dawn/dusk, and night markings around the circle.  You will see daytime grow in the summer and shrink in the winter.
 
 The planetary motion model is based on algorithms from the sophisticated VSOP model of planetary motion for very good accuracy for visual and general observation purposes for hundreds and thousands of years into the past and future. You can view solar system, planet, and dwarf planet, positions with very good accuracy for +/- 4000 years and with reasonable, though not perfect, accuracy through tens of thousands of years into the future or past.
 
@@ -70,13 +82,14 @@ _Widget Usage Tips - What you need to know to make it work_
  * Move to the second screen of the widget by pressing BACK.
  * Exit the Widget by pressing BACK twice.
  * The second screen is set up to move time forward or by BY DAY.  Press START or use UP/DOWN to move time forward for the next several days or months.
+
  * TIP: The Solar Clock can run forward or backwards tens, hundreds, and even thousands of years.  Set a time increment of weeks or months and watch how the Sun, sunrise/sunset/dawn/dusk marks, horizon, Solstice & Equinox marks (indicating seasons) all move over longer time spans.
 
  * TIP: Just opening the app gives a quick view of what's up tonight/right now. 
 
  * TIP: Search for new moon, full moon, planetary conjunctions, etc.
    
- If you want to explore in more detail, install THE PLANETS app.  The Widget version is very constrained by memory requirements, and has only a few options and views.
+ If you want to explore in more detail, install THE PLANETS app.  The Widget version is very constrained by memory requirements, and has only a few essential options and views.
 
 **APP TECHNICAL DETAILS**
 
