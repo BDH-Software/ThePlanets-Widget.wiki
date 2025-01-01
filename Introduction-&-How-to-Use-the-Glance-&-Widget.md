@@ -7,7 +7,7 @@ Additional markings on the Widget Solar Clock view show sunrise, sunset, moon ph
 This is the glance/widget version of The Planets.
 
 **BUTTONS**
- * _START_ starts & stops time
+ * _START_ starts & stops time.  (To prevent inadvertently wasting battery, the Widget will run for 1 minute only, then stop. Just press _START_ again if you want to see more.)
  * _UP/DOWN_ move time forward/backward OR, if time is _STARTED_, makes time move faster/slower
  * _BACK_ moves to 2nd screen (time increment 24 hrs) and then _EXITS_
  * _MENU_ allows you to change several options & see help/planet abbreviations, including: Show more or fewer planets, make planet size larger or smaller, show planet labels or not, view help tips & planet abbreviations.
@@ -42,6 +42,13 @@ When you press _BACK_ you will move to the second screen.  It looks the same as 
  * Watch the sunrise, sunset, dawn/dusk, astronomical dawn/dusk, and night markings around the circle.  You will see daytime grow in the summer and shrink in the winter.
 
 The planetary motion model is based on algorithms from the sophisticated VSOP model of planetary motion for very good accuracy for visual and general observation purposes for hundreds and thousands of years into the past and future. You can view solar system, planet, and dwarf planet, positions with very good accuracy for +/- 4000 years and with reasonable, though not perfect, accuracy through tens of thousands of years into the future or past.
+
+**BATTERY**
+The Widget is designed to be very sparing of battery usage. Obviously if it is running and calculating planet positions every day for the next year, that uses some battery - that is why it auto-stops after one minute: To prevent you from accidentally leaving it running for hours on end, which would run down the battery.
+
+But when it is stopped, it uses practically no battery.  It will update once per minute to update the time - much like a watchface - and to update planet & sun positions to reflect the time time & date.  But in between that once-per-minute update it uses essentially no battery.
+
+In fact you can put the widget up, much like a watchface, and use it as a solar watch.  Just beware that it will continue to increment the time from where you are - if you are at the current time, it will remain on the current time.  If you have pressed START and are 5 minutes or 20 minutes or 3 days ahead of the current time, it will increment time and stay 5 minutes or 20 minutes or 3 days ahead.
 
 **USAGE AND TIPS**
 *Planet abbreviations:*
